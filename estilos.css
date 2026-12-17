@@ -1,0 +1,123 @@
+body {
+  background-color: #000000;
+  color: #d4d4d4;
+  margin: 0;
+  padding: 2rem;
+}
+
+.hoja {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #0a0a0a;
+  padding: 2rem 2.5rem;
+  border-radius: 8px;
+  border: 1px solid #262626;
+}
+
+.barra-controles {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #0a0a0a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #262626;
+}
+
+.titulo-principal {
+  font-family: "Yu Gothic", "Meiryo", "MS PGothic", sans-serif;
+  font-size: 28px;
+  line-height: 2.1;
+  margin: 0;
+  text-align: center;
+  color: #e5e5e5;
+}
+
+.botones-grupo {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#btnFurigana,
+#btnTraduccion {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #a3a3a3;
+  background-color: #a3a3a3;
+  color: #000000;
+  cursor: pointer;
+}
+
+#btnFurigana.off,
+#btnTraduccion.off {
+  background-color: transparent;
+  color: #a3a3a3;
+  border-color: #525252;
+}
+
+.hoja.sin-furigana rt {
+  display: none;
+}
+
+.hoja.sin-traduccion .traduccion {
+  display: none;
+}
+
+.linea-japones {
+  font-family: "Yu Gothic", "Meiryo", "MS PGothic", sans-serif;
+  font-size: 26px;
+  line-height: 2.3;
+  margin: 0 0 0.6rem 0;
+  color: #d4d4d4;
+}
+
+.traduccion {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.4;
+  color: #8e8e93;
+  margin-left: 10px;
+}
+
+rt {
+  font-size: 0.55em;
+  line-height: 1;
+  color: #737373;
+}
+
+@media print {
+  body,
+  .hoja,
+  .barra-controles {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .barra-controles {
+    position: static;
+  }
+
+  .botones-grupo {
+    display: none;
+  }
+
+  .titulo-principal,
+  .linea-japones,
+  .traduccion,
+  rt {
+    color: #000000;
+  }
+}

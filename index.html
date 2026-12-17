@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Práctica Kanji y Furigana</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <main class="hoja">
+    <div class="barra-controles">
+      <h1 class="titulo-principal">
+        ０から<ruby>始<rt>はじ</rt></ruby>める<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby><ruby>会<rt>かい</rt></ruby><ruby>話<rt>わ</rt></ruby>
+      </h1>
+
+      <div class="botones-grupo">
+        <button id="btnFurigana" type="button" aria-pressed="true">Furigana: ON</button>
+        <button id="btnTraduccion" type="button" aria-pressed="true">Traducción: ON</button>
+      </div>
+    </div>
+
+    <!-- Aquí JavaScript generará todas las oraciones -->
+    <div id="listaOraciones"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
