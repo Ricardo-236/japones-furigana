@@ -72,8 +72,7 @@ const hoja = document.querySelector(".hoja");
 
 const nivelesTamano = [
   { clase: null, etiqueta: "Tamaño: Normal", presionado: "false", esOff: true },
-  { clase: "tamano-grande", etiqueta: "Tamaño: Grande", presionado: "true", esOff: false },
-  { clase: "tamano-extra", etiqueta: "Tamaño: Extra", presionado: "true", esOff: false }
+  { clase: "tamano-grande", etiqueta: "Tamaño: Grande", presionado: "true", esOff: false }
 ];
 
 let indiceTamano = 0;

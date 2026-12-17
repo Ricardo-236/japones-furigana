@@ -16,12 +16,9 @@ body {
 }
 
 .hoja.tamano-grande {
-  --tamano-kanji: 42px;
+  --tamano-kanji: 52px;
 }
 
-.hoja.tamano-extra {
-  --tamano-kanji: 62px;
-}
 
 .barra-controles {
   position: sticky;
