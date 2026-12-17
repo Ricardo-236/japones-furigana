@@ -9,16 +9,20 @@ const leccionActual = {
       jp: "私[わたし]は東[とう]京[きょう]に住[す]んでいます",
       es: "Yo vivo en Tokio."
     },
+     {
+      jp: "東[とう]京[きょう]なんですね",
+      es: "Ah, es Tokio, ¿verdad?"
+    },
     {
-      jp: "東[とう]京[きょう]なんですね はい 鳥[とり]山[やま]さんはどこに住[す]んでますか",
-      es: "Ah, es Tokio, ¿verdad? Sí. ¿Dónde vive el Sr. Toriyama?"
+      jp: "はい 鳥[とり]山[やま]さんはどこに住[す]んでますか",
+      es: "Sí. ¿Dónde vive el Sr. Toriyama?"
     },
     {
       jp: "僕[ぼく]は大[おお]阪[さか]に住[す]んでます",
       es: "Yo vivo en Osaka."
     },
     {
-      jp: "大[おお]阪[さか]に住[す]んでるんですか?へえ",
+      jp: "大[おお]阪[さか]に住[す]んでるんですか?",
       es: "¿Vive en Osaka? Oh, ya veo."
     },
     {
@@ -46,16 +50,32 @@ const leccionActual = {
       es: "El Skytree es famoso, sí."
     },
     {
-      jp: "知[し]ってますか スカイツリー知[し]ってますよスカイツリーに行[い]ったことはありますか?スカイツリーはまだ行[い]ったことがないんです",
-      es: "¿Lo conoces? Sí, conozco el Skytree. ¿Has ido alguna vez al Skytree? Al Skytree aún no he ido."
+      jp: "知[し]ってますか",
+      es: "¿Lo conoces?"
+    },
+    {
+      jp: "スカイツリー知[し]ってますよ",
+      es: "Sí, conozco el Skytree."
+    },
+    {
+      jp: "スカイツリーに行[い]ったことはありますか?",
+      es: "¿Has ido alguna vez al Skytree?"
+    },
+    {
+      jp: "スカイツリーはまだ行[い]ったことがないんです",
+      es: "Al Skytree aún no he ido."
     },
     {
       jp: "行[い]くべきですよ",
       es: "Deberías ir."
     },
     {
-      jp: "東[とう]京[きょう]タワーは行[い]ったことありますか?もちろん何[なん]回[かい]も行[い]ったことあります",
-      es: "¿Has ido a la Torre de Tokio? Claro, he ido muchas veces."
+      jp: "東[とう]京[きょう]タワーは行[い]ったことありますか?",
+      es: "¿Has ido a la Torre de Tokio?"
+    },
+    {
+      jp: "もちろん何[なん]回[かい]も行[い]ったことあります",
+      es: "Claro, he ido muchas veces."
     },
     {
       jp: "私[わたし] も 東[とう] 京[きょう] タワー は 行[い]っ た こと あり ます",
