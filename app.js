@@ -67,7 +67,16 @@ const leccionActual = {
 const listaOraciones = document.getElementById("listaOraciones");
 const btnFurigana = document.getElementById("btnFurigana");
 const btnTraduccion = document.getElementById("btnTraduccion");
+const btnTamano = document.getElementById("btnTamano");
 const hoja = document.querySelector(".hoja");
+
+const nivelesTamano = [
+  { clase: null, etiqueta: "Tamaño: Normal", presionado: "false", esOff: true },
+  { clase: "tamano-grande", etiqueta: "Tamaño: Grande", presionado: "true", esOff: false },
+  { clase: "tamano-extra", etiqueta: "Tamaño: Extra", presionado: "true", esOff: false }
+];
+
+let indiceTamano = 0;
 
 function formatearFurigana(texto) {
   return texto.replace(
@@ -83,7 +92,7 @@ function renderizarLeccion(datos) {
   datos.oraciones.forEach(({ jp, es }) => {
     const p = document.createElement("p");
     p.className = "linea-japones";
-    p.innerHTML = `${formatearFurigana(jp)} <span class="traduccion">— ${es}</span>`;
+    p.innerHTML = `<span class="texto-jp">${formatearFurigana(jp)}</span><span class="traduccion">${es}</span>`;
     listaOraciones.appendChild(p);
   });
 }
@@ -106,4 +115,21 @@ btnTraduccion.addEventListener("click", () => {
   btnTraduccion.textContent = estaActiva ? "Traducción: ON" : "Traducción: OFF";
   btnTraduccion.classList.toggle("off", !estaActiva);
   btnTraduccion.setAttribute("aria-pressed", String(estaActiva));
+});
+
+btnTamano.addEventListener("click", () => {
+  if (nivelesTamano[indiceTamano].clase) {
+    hoja.classList.remove(nivelesTamano[indiceTamano].clase);
+  }
+
+  indiceTamano = (indiceTamano + 1) % nivelesTamano.length;
+  const actual = nivelesTamano[indiceTamano];
+
+  if (actual.clase) {
+    hoja.classList.add(actual.clase);
+  }
+
+  btnTamano.textContent = actual.etiqueta;
+  btnTamano.classList.toggle("off", actual.esOff);
+  btnTamano.setAttribute("aria-pressed", actual.presionado);
 });

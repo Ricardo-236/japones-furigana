@@ -6,12 +6,21 @@ body {
 }
 
 .hoja {
+  --tamano-kanji: 26px;
   max-width: 900px;
   margin: 0 auto;
   background-color: #0a0a0a;
   padding: 2rem 2.5rem;
   border-radius: 8px;
   border: 1px solid #262626;
+}
+
+.hoja.tamano-grande {
+  --tamano-kanji: 42px;
+}
+
+.hoja.tamano-extra {
+  --tamano-kanji: 62px;
 }
 
 .barra-controles {
@@ -46,7 +55,8 @@ body {
 }
 
 #btnFurigana,
-#btnTraduccion {
+#btnTraduccion,
+#btnTamano {
   font-family: system-ui, -apple-system, sans-serif;
   font-size: 14px;
   font-weight: 600;
@@ -59,7 +69,8 @@ body {
 }
 
 #btnFurigana.off,
-#btnTraduccion.off {
+#btnTraduccion.off,
+#btnTamano.off {
   background-color: transparent;
   color: #a3a3a3;
   border-color: #525252;
@@ -74,19 +85,29 @@ body {
 }
 
 .linea-japones {
+  display: block;
+  margin: 0 0 1.4rem 0;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.texto-jp {
+  display: block;
+  width: 100%;
   font-family: "Yu Gothic", "Meiryo", "MS PGothic", sans-serif;
-  font-size: 26px;
-  line-height: 2.3;
-  margin: 0 0 0.6rem 0;
+  font-size: var(--tamano-kanji);
+  line-height: 2.1;
   color: #d4d4d4;
 }
 
 .traduccion {
+  display: block;
+  width: 100%;
   font-family: system-ui, -apple-system, sans-serif;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.4;
   color: #8e8e93;
-  margin-left: 10px;
+  margin-top: 0.35rem;
 }
 
 rt {
