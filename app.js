@@ -80,6 +80,102 @@ const leccionActual = {
     {
       jp: "私[わたし] も 東[とう] 京[きょう] タワー は 行[い]っ た こと あり ます",
       es: "Yo también he ido a la Torre de Tokio."
+    },
+    {
+      jp: "そう な ん です ね じゃあ 大[おお]阪[さか] に は どんな 場[ば]所[しょ] が ある ん です か",
+      es: "Ya veo. Entonces, ¿qué tipo de lugares hay en Osaka?"
+    },
+    {
+      jp: "大[おお]阪[さか] に は 通[つう]天[てん] が あり ます 通[つう]天[てん] はい",
+      es: "En Osaka está Tsūten[kaku]. ¿Tsūten? Sí."
+    },
+    {
+      jp: "何[なん] です か それ",
+      es: "¿Qué es eso?"
+    },
+    {
+      jp: "タワー です タワー 行[い]っ た こと あり ます か 行[い]っ た こと は 1[いち]度[ど] も ない です",
+      es: "Es una torre. ¿Una torre? ¿Has ido alguna vez? No he ido ni una sola vez."
+    },
+    {
+      jp: "大[おお]阪[さか] に は 行[い]っ た こと あり ます か いい まだ ない ん です",
+      es: "¿Has ido a Osaka? No, todavía no."
+    },
+    {
+      jp: "そう な ん です か な の で 1[いち]度[ど] は 行[い]っ て み たい ん です けど 時[じ]間[かん] が なく て 行[い]け て ない ん です よ",
+      es: "Ya veo. Por eso me gustaría ir al menos una vez, pero no tengo tiempo y no he podido ir."
+    },
+    {
+      jp: "大[おお]阪[さか] で 有[ゆう]名[めい] な の は 道[どう]頓[とん]堀[ぼり] です",
+      es: "Lo famoso en Osaka es Dotonbori."
+    },
+    {
+      jp: "道[どう]頓[とん]堀[ぼり]って何[なん]ですか?場[ば]所[しょ]ですかね?川[かわ]",
+      es: "¿Qué es Dotonbori? ¿Será un lugar? ¿Un río?"
+    },
+    {
+      jp: "ま川[かわ]はあります 川[かわ]は はいはああの有[ゆう]名[めい]な川[かわ]ですか",
+      es: "Bueno, hay un río. ¿Un río? Sí, sí. Ah, ¿ese río famoso?"
+    },
+    {
+      jp: "そうですね橋[はし]がかかってるところ橋[はし]がかかってるとこです",
+      es: "Así es, ¿no? El lugar donde cruza un puente. Es el lugar donde hay un puente."
+    },
+    {
+      jp: "あ見[み]たことはあります写[しゃ]真[しん]とかでね",
+      es: "Ah, lo he visto, en fotos y cosas así."
+    },
+    {
+      jp: "うん 東[とう]京[きょう]は美[お]味[い]しい食[た]べ物[もの]ありますか",
+      es: "Ajá. ¿En Tokio hay comida rica?"
+    },
+    {
+      jp: "ありますよ東[とう]京[きょう]には色[いろ]々[いろ]な食[た]べ物[もの]があります例[たと]えば寿[す]司[し]寿[す]司[し]はとっても美[お]味[い]しいです",
+      es: "Sí hay. En Tokio hay varias comidas; por ejemplo, sushi. El sushi es muy rico."
+    },
+    {
+      jp: "寿[す]司[し]は大[おお]阪[さか]にもあります本[ほん]当[とう]ですか",
+      es: "El sushi también está en Osaka. ¿En serio?"
+    },
+    {
+      jp: "はいそしたら東[とう]京[きょう]にはもんじゃ屋[や]さんがたくさんあるんですよ",
+      es: "Sí. Entonces, en Tokio hay muchos locales de monja."
+    },
+    {
+      jp: "東[とう]京[きょう]のもんじゃ屋[や]さんは有[ゆう]名[めい]ですよね知[し]ってますか?知[し]ってますよ",
+      es: "Los locales de monja de Tokio son famosos, ¿verdad? ¿Los conoces? Sí, los conozco."
+    },
+    {
+      jp: "もんじゃ屋[や] さん に 行[い]っ た こと は あり ます か もちろん あり ます で も 東[とう]京[きょう] の もんじゃ は 高[たか]い の で 気[き] を つけて ください ね",
+      es: "¿Has ido a un local de monja? Claro que sí. Pero el monja de Tokio es caro, así que ten cuidado, por favor."
+    },
+    {
+      jp: "東[とう]京[きょう] の もんじゃ焼[や]き 屋[や] さん は 高[たか]い ん です ね そう な ん です 金[きん]額[がく] が 高[たか]い の で 食[た]べ すぎ に 注[ちゅう]意[い] です ね",
+      es: "Los locales de monjayaki de Tokio son caros, ¿verdad? Así es. Como el precio es alto, hay que tener cuidado de no comer demasiado."
+    },
+    {
+      jp: "いくらぐらいするんですか?大[だい]体[たい]",
+      es: "¿Cuánto cuesta más o menos? Aproximadamente."
+    },
+    {
+      jp: "1000 円[えん]から 1500 円[えん]ぐらいですね 1 つ の もんじゃ で 1000 円[えん]から 1500 円[えん]するんですか するんですよそれはすごい高[たか]いですね",
+      es: "Unos 1000 a 1500 yenes, más o menos. ¿Cuesta entre 1000 y 1500 yenes por un monja? Sí cuesta. ¡Eso es muy caro!"
+    },
+    {
+      jp: "もんじゃ を 家[いえ]で作[つく]りますか",
+      es: "¿Haces monja en casa?"
+    },
+    {
+      jp: "私[わたし]は家[いえ]でも作[つく]ります",
+      es: "Yo también lo hago en casa."
+    },
+    {
+      jp: "家[いえ]でも作[つく]ると安[やす]いですよね",
+      es: "Si lo haces en casa, sale barato, ¿verdad?"
+    },
+    {
+      jp: "家[いえ]で作[つく]るとすごく安[やす]いです",
+      es: "Si lo haces en casa, es muy barato."
     }
   ]
 };
